@@ -494,6 +494,7 @@
 /* ---------- 입력 ---------- */
 .field {
   display: grid;
+  align-content: start;
   gap: 10px;
   min-width: 0;
 }

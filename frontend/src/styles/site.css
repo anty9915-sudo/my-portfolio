@@ -1046,6 +1046,8 @@
 
 .filter-panel {
   display: grid;
+  /* 기술 버튼 줄이 길어도 검색창·정렬 칸이 화면 밖으로 늘어나지 않게 한다 */
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
   margin-bottom: 0;
   padding: 20px 22px;
@@ -1154,6 +1156,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  min-width: 0;
 }
 
 .filter-chip {
@@ -2125,7 +2128,7 @@ a.contact-card:hover {
   }
 
   .study-row {
-    grid-template-columns: 56px 1fr 20px;
+    grid-template-columns: 72px 1fr 20px;
     gap: 12px;
     padding: 20px 0;
   }

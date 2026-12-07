@@ -401,6 +401,11 @@
   flex-wrap: wrap;
 }
 
+/* 등록·수정 화면은 form으로 감싸져 있어 위쪽 grid 간격이 적용되지 않는다 */
+form > .admin-page-head {
+  margin-bottom: 24px;
+}
+
 .admin-page-head__title {
   margin: 0;
   color: var(--tx-hi);
